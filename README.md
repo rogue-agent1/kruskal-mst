@@ -1,7 +1,5 @@
 # kruskal-mst
-Kruskal's minimum spanning tree algorithm. Zero dependencies.
-## Usage
-```
-python3 kruskal_mst.py demo
-python3 kruskal_mst.py random 15
+Kruskal's minimum spanning tree. Zero dependencies.
+```bash
+python3 kruskal_mst.py
 ```
